@@ -26,3 +26,6 @@ O aplicativo tem a funcionalidade de informar os usuarios da diversidade do hip-
 
 
 ### Vídeo da funcionalidade do APP 
+
+https://youtu.be/i7HSAtmdLFE
+
